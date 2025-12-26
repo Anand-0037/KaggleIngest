@@ -50,6 +50,8 @@ def main():
         if os.path.exists(cred_path):
             try:
                 import json
+import utils.transport
+import utils.session
                 with open(cred_path) as f:
                     data = json.load(f)
                     kaggle_creds = {"username": data["username"], "key": data["key"]}
